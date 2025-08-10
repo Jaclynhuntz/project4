@@ -1,0 +1,56 @@
+body {
+    text-align:left;
+    background-color: #f9f9ec;
+    font-family: Arial, Sans sans-serif;
+    margin: 10%;
+}
+li {
+    list-style-type: none;
+    padding: 10px;
+}
+.lavishly-yours-regular {
+  font-family: "Lavishly Yours", cursive;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.lora {
+  font-family: "Lora", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h1{
+    color:#4779a6;
+    text-align-last: center;
+    font-family: 'Lavishly Yours';
+    font-size: xx-large;
+}
+h2{
+    color:#6d4c07;
+    text-align-last: center;
+    font-family: 'Lavishly Yours';
+    font-size: x-large;
+}
+div{
+    display:flex;
+    flex-direction:row;
+    justify-content: space-evenly;
+    height:50px;
+    font-family: 'Lavishly Yours';
+    
+}
+a{
+    color:#4779a6
+}
+section{
+    border:dotted;
+    outline-width:medium;
+    outline-color: #6d4c07;
+}
+p{
+    text-align: left;
+    line-height:1.3em;
+    font-family: 'Lora';
+}
